@@ -1,0 +1,78 @@
+/* Animation Styles */
+
+/* Scroll reveal */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Service card hover glow */
+.service-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 8px;
+  opacity: 0;
+  transition: opacity 0.3s;
+  pointer-events: none;
+  box-shadow: 0 0 0 2px rgba(69,156,151,0.3);
+}
+.service-card { position: relative; }
+.service-card:hover::after { opacity: 1; }
+
+/* Hero badge pulse */
+@keyframes pulse-border {
+  0%, 100% { border-color: rgba(69,156,151,0.5); }
+  50% { border-color: rgba(69,156,151,0.9); }
+}
+.hero-badge { animation: pulse-border 3s ease-in-out infinite; }
+
+/* Nav logo hover */
+.nav-logo img {
+  transition: transform 0.3s ease;
+}
+.nav-logo:hover img {
+  transform: scale(1.05);
+}
+
+/* Approach card icon spin on hover */
+.approach-card:hover .icon-wrap svg {
+  animation: spin-once 0.5s ease;
+}
+@keyframes spin-once {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Contact icon bounce on hover */
+.contact-info-item:hover .contact-icon {
+  animation: bounce-icon 0.4s ease;
+}
+@keyframes bounce-icon {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.12); }
+}
+
+/* Credential dot pulse on hover */
+.credential-item:hover .credential-dot {
+  animation: dot-pulse 0.3s ease;
+}
+@keyframes dot-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.5); }
+}
+
+/* Hero content fade in */
+.hero-content {
+  animation: fadeIn 0.9s ease 0.2s both;
+}
+
+/* Trust items slide in */
+.hero-trust {
+  animation: fadeInUp 0.8s ease 0.6s both;
+}

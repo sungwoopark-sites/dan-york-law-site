@@ -1,0 +1,85 @@
+{
+  "business_name": "Law Office of Daniel R. York",
+  "tagline": "Elder Law Attorney — Fullerton & Orange County",
+  "phone": "(714) 738-3400",
+  "email": "DanYorkLaw@aol.com",
+  "address": {
+    "street": "1953 E. Chapman Ave.",
+    "building": "Chapman Law Building",
+    "city": "Fullerton",
+    "state": "CA",
+    "zip": "92831",
+    "po_box": "PO Box 3477, Fullerton, CA 92834-3477"
+  },
+  "hours": "Monday–Friday, 9:00 AM – 5:00 PM",
+  "fee_structure": "Fixed fee arrangements (quoted upfront in writing)",
+  "attorney": {
+    "name": "Daniel R. York",
+    "title": "Elder Law Attorney",
+    "bar_number": 132078,
+    "licensed_since": 1987,
+    "law_school": "Western State University College of Law (J.D.)",
+    "undergraduate": "UC Berkeley",
+    "bar_admissions": [
+      "California State Bar",
+      "U.S. Federal District Court, Central District of California"
+    ],
+    "professional_memberships": [
+      "National Academy of Elder Law Attorneys (NAELA)",
+      "California State Bar, Trusts and Estates Section",
+      "Wealth Counsel, LLC",
+      "North Orange County Senior Collaborative (Chair)"
+    ]
+  },
+  "practice_areas": [
+    {
+      "name": "Estate Planning",
+      "description": "Comprehensive planning including wills, trusts, powers of attorney, and advance health care directives. Goes beyond a Last Will — counsels clients to reflect goals and wishes for every phase of life and after passing."
+    },
+    {
+      "name": "Long-Term Care Planning",
+      "description": "Reviews private and public resources to meet long-term care needs. Ensures your estate plan supports and maximizes long-term care options."
+    },
+    {
+      "name": "Estate Administration & Probate",
+      "description": "Handles duties for those left in charge upon passing. Manages deadlines, notices, record-keeping, and final distribution of assets — even when probate court is not required."
+    },
+    {
+      "name": "Trust Administration",
+      "description": "Administration of living trusts after the grantor's death or incapacity."
+    },
+    {
+      "name": "Conservatorship",
+      "description": "Legal process for managing affairs of individuals unable to do so themselves."
+    },
+    {
+      "name": "Incapacity Planning",
+      "description": "Chosen trustee and agent act to manage finances and care in the event of incapacitating disability."
+    },
+    {
+      "name": "Powers of Attorney",
+      "description": "Durable financial and health care powers of attorney."
+    },
+    {
+      "name": "Advance Health Care Directives",
+      "description": "Documents specifying your medical wishes when you cannot communicate."
+    }
+  ],
+  "social_links": {
+    "linkedin": "https://www.linkedin.com/in/dan-york-6224808/"
+  },
+  "brand_colors": {
+    "primary": "#459C97",
+    "primary_dark": "#2d6e6b",
+    "secondary": "#f5f0e8",
+    "accent": "#1a3a3a"
+  },
+  "images_downloaded": [
+    "assets/images/hero.webp",
+    "assets/images/attorney.webp",
+    "assets/images/logo.webp",
+    "assets/images/banner.webp",
+    "assets/images/office.webp",
+    "assets/favicon.ico"
+  ]
+}

@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Law Office of Daniel R. York | Elder Law Attorney | Fullerton, CA</title>
+  <meta name="description" content="Elder law attorney serving Fullerton and Orange County. Estate planning, trusts, probate, long-term care planning, and conservatorship. Fixed fee arrangements. Call (714) 738-3400.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Law Office of Daniel R. York | Elder Law Attorney | Fullerton, CA">
+  <meta property="og:description" content="Elder law attorney serving Fullerton and Orange County. Estate planning, trusts, probate, long-term care planning, and conservatorship. Fixed fee arrangements.">
+  <meta property="og:image" content="https://dan-york-law-site.vercel.app/assets/images/hero.webp">
+  <meta property="og:url" content="https://dan-york-law-site.vercel.app">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/favicon.ico">
+
+  <!-- Preconnect for Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Google Fonts: Non-render-blocking -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"></noscript>
+
+  <!-- Preload hero image -->
+  <link rel="preload" as="image" href="assets/images/hero.webp">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "Law Office of Daniel R. York",
+    "description": "Elder law attorney serving Fullerton and Orange County. Estate planning, trusts, probate, long-term care planning, and conservatorship.",
+    "url": "https://dan-york-law-site.vercel.app",
+    "telephone": "(714) 738-3400",
+    "email": "DanYorkLaw@aol.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1953 E. Chapman Ave.",
+      "addressLocality": "Fullerton",
+      "addressRegion": "CA",
+      "postalCode": "92831",
+      "addressCountry": "US"
+    },
+    "openingHours": "Mo-Fr 09:00-17:00",
+    "image": "https://dan-york-law-site.vercel.app/assets/images/attorney.webp",
+    "areaServed": "Orange County, CA",
+    "knowsAbout": ["Elder Law", "Estate Planning", "Probate", "Trust Administration", "Conservatorship", "Long-Term Care Planning"]
+  }
+  </script>
+
+  <!-- Critical Inline CSS -->
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --teal: #459C97;
+      --teal-dark: #2d6e6b;
+      --teal-deeper: #1a4a47;
+      --cream: #f5f0e8;
+      --dark: #1a2e2d;
+      --text: #2d3a39;
+      --text-light: #5a6b6a;
+      --white: #ffffff;
+      --font-serif: 'Playfair Display', Georgia, serif;
+      --font-sans: 'Inter', system-ui, sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* NAV */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: rgba(26, 46, 45, 0.97);
+      backdrop-filter: blur(8px);
+      padding: 0 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      transition: box-shadow 0.3s;
+    }
+    nav.scrolled { box-shadow: 0 2px 20px rgba(0,0,0,0.25); }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+    .nav-logo img {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .nav-logo-text {
+      display: flex;
+      flex-direction: column;
+    }
+    .nav-logo-name {
+      font-family: var(--font-serif);
+      font-size: 1rem;
+      color: var(--white);
+      line-height: 1.2;
+      font-weight: 600;
+    }
+    .nav-logo-sub {
+      font-size: 0.7rem;
+      color: var(--teal);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 28px;
+    }
+    .nav-links a {
+      color: rgba(255,255,255,0.85);
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--teal); }
+    .nav-cta {
+      background: var(--teal);
+      color: var(--white) !important;
+      padding: 8px 20px;
+      border-radius: 4px;
+      transition: background 0.2s !important;
+    }
+    .nav-cta:hover { background: var(--teal-dark) !important; color: var(--white) !important; }
+
+    /* HAMBURGER */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 4px;
+    }
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--white);
+      border-radius: 2px;
+      transition: all 0.3s;
+    }
+
+    /* MOBILE NAV */
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      top: 68px; left: 0; right: 0;
+      background: var(--dark);
+      padding: 24px 5%;
+      z-index: 999;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .mobile-nav[aria-hidden="false"] { display: flex; }
+    .mobile-nav a {
+      color: rgba(255,255,255,0.9);
+      text-decoration: none;
+      font-size: 1rem;
+      font-weight: 500;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .mobile-nav .mob-cta {
+      background: var(--teal);
+      color: var(--white);
+      text-align: center;
+      padding: 12px;
+      border-radius: 4px;
+      border: none;
+      margin-top: 4px;
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 100svh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+    .hero-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 30%;
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(105deg, rgba(26,46,45,0.88) 40%, rgba(69,156,151,0.35) 100%);
+      z-index: 1;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 120px 5% 80px;
+      max-width: 720px;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(69,156,151,0.25);
+      border: 1px solid rgba(69,156,151,0.5);
+      color: var(--teal);
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 100px;
+      margin-bottom: 24px;
+    }
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.2rem, 5vw, 3.8rem);
+      color: var(--white);
+      line-height: 1.15;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+    .hero h1 em {
+      font-style: normal;
+      color: var(--teal);
+    }
+    .hero-sub {
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      color: rgba(255,255,255,0.82);
+      margin-bottom: 40px;
+      line-height: 1.7;
+      max-width: 560px;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--teal);
+      color: var(--white);
+      padding: 14px 30px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .btn-primary:hover { background: var(--teal-dark); transform: translateY(-1px); }
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 2px solid rgba(255,255,255,0.6);
+      color: var(--white);
+      padding: 13px 28px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .btn-outline:hover { border-color: var(--white); background: rgba(255,255,255,0.08); }
+
+    .hero-trust {
+      position: absolute;
+      bottom: 32px;
+      left: 5%;
+      z-index: 2;
+      display: flex;
+      gap: 32px;
+    }
+    .hero-trust-item {
+      display: flex;
+      flex-direction: column;
+    }
+    .hero-trust-item strong {
+      color: var(--white);
+      font-size: 1.3rem;
+      font-family: var(--font-serif);
+    }
+    .hero-trust-item span {
+      color: rgba(255,255,255,0.65);
+      font-size: 0.78rem;
+      letter-spacing: 0.03em;
+    }
+
+    /* SECTION COMMON */
+    section { padding: 90px 5%; }
+    .section-label {
+      font-size: 0.75rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--teal);
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+      color: var(--dark);
+      line-height: 1.25;
+      margin-bottom: 20px;
+    }
+    .section-lead {
+      font-size: 1.05rem;
+      color: var(--text-light);
+      max-width: 640px;
+      line-height: 1.8;
+    }
+    .container { max-width: 1140px; margin: 0 auto; }
+
+    /* PRACTICE AREAS */
+    .services { background: var(--cream); }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 24px;
+      margin-top: 56px;
+    }
+    .service-card {
+      background: var(--white);
+      border-radius: 8px;
+      padding: 32px 28px;
+      border-left: 4px solid var(--teal);
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .service-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.08); }
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      background: rgba(69,156,151,0.12);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+    .service-icon svg { color: var(--teal); }
+    .service-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      color: var(--dark);
+      margin-bottom: 10px;
+    }
+    .service-card p {
+      font-size: 0.9rem;
+      color: var(--text-light);
+      line-height: 1.7;
+    }
+
+    /* ABOUT */
+    .about { background: var(--white); }
+    .about-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 72px;
+      align-items: center;
+    }
+    .about-image-wrap {
+      position: relative;
+    }
+    .about-image-wrap img {
+      width: 100%;
+      border-radius: 8px;
+      display: block;
+    }
+    .about-accent {
+      position: absolute;
+      bottom: -20px;
+      right: -20px;
+      width: 60%;
+      height: 60%;
+      border: 4px solid var(--teal);
+      border-radius: 8px;
+      z-index: -1;
+    }
+    .about-credentials {
+      margin-top: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .credential-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.9rem;
+      color: var(--text-light);
+    }
+    .credential-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--teal);
+      border-radius: 50%;
+      margin-top: 6px;
+      flex-shrink: 0;
+    }
+
+    /* APPROACH */
+    .approach {
+      background: var(--teal-deeper);
+      color: var(--white);
+      text-align: center;
+    }
+    .approach .section-title { color: var(--white); }
+    .approach .section-lead { color: rgba(255,255,255,0.78); margin: 0 auto 48px; }
+    .approach-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 24px;
+    }
+    .approach-card {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 8px;
+      padding: 32px 24px;
+      text-align: center;
+      transition: background 0.25s;
+    }
+    .approach-card:hover { background: rgba(255,255,255,0.12); }
+    .approach-card .icon-wrap {
+      width: 52px;
+      height: 52px;
+      background: rgba(69,156,151,0.25);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+    }
+    .approach-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      margin-bottom: 10px;
+      color: var(--white);
+    }
+    .approach-card p {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.7);
+      line-height: 1.7;
+    }
+
+    /* CONTACT */
+    .contact { background: var(--cream); }
+    .contact-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+    }
+    .contact-info-items { margin-top: 32px; display: flex; flex-direction: column; gap: 20px; }
+    .contact-info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      background: var(--white);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    .contact-info-item strong {
+      display: block;
+      font-size: 0.8rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 4px;
+    }
+    .contact-info-item a, .contact-info-item span {
+      color: var(--dark);
+      text-decoration: none;
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+    .contact-info-item a:hover { color: var(--teal); }
+
+    /* FORM */
+    .contact-form-wrap h3 {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      color: var(--dark);
+      margin-bottom: 8px;
+    }
+    .contact-form-wrap p {
+      color: var(--text-light);
+      font-size: 0.9rem;
+      margin-bottom: 28px;
+    }
+    .form-group { margin-bottom: 18px; }
+    .form-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--dark);
+      margin-bottom: 6px;
+      letter-spacing: 0.03em;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1.5px solid #d0d8d7;
+      border-radius: 5px;
+      font-size: 0.92rem;
+      font-family: var(--font-sans);
+      color: var(--dark);
+      background: var(--white);
+      transition: border-color 0.2s;
+      outline: none;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus { border-color: var(--teal); }
+    .form-group textarea { height: 120px; resize: vertical; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .btn-submit {
+      width: 100%;
+      background: var(--teal);
+      color: var(--white);
+      border: none;
+      padding: 14px;
+      border-radius: 5px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: var(--font-sans);
+      transition: background 0.2s;
+    }
+    .btn-submit:hover { background: var(--teal-dark); }
+
+    /* FOOTER */
+    footer {
+      background: var(--dark);
+      color: rgba(255,255,255,0.7);
+      padding: 48px 5% 32px;
+    }
+    .footer-inner {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 40px;
+    }
+    .footer-brand h3 {
+      font-family: var(--font-serif);
+      color: var(--white);
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+    .footer-brand p {
+      font-size: 0.85rem;
+      line-height: 1.7;
+      max-width: 300px;
+    }
+    .footer-col h4 {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--teal);
+      margin-bottom: 16px;
+    }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-col ul a {
+      color: rgba(255,255,255,0.65);
+      text-decoration: none;
+      font-size: 0.88rem;
+      transition: color 0.2s;
+    }
+    .footer-col ul a:hover { color: var(--teal); }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.82rem;
+    }
+    .footer-bottom a { color: rgba(255,255,255,0.5); text-decoration: none; }
+    .footer-bottom a:hover { color: var(--teal); }
+
+    /* SCROLL REVEAL */
+    .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .about-inner { grid-template-columns: 1fr; gap: 48px; }
+      .contact-inner { grid-template-columns: 1fr; gap: 48px; }
+      .footer-inner { grid-template-columns: 1fr 1fr; }
+      .hero-trust { gap: 20px; }
+    }
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      section { padding: 64px 5%; }
+      .footer-inner { grid-template-columns: 1fr; gap: 32px; }
+      .hero-trust { display: none; }
+      .form-row { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 480px) {
+      .hero h1 { font-size: 2rem; }
+      .hero-actions { flex-direction: column; }
+    }
+
+    /* Success message */
+    .form-success {
+      display: none;
+      background: rgba(69,156,151,0.1);
+      border: 1.5px solid var(--teal);
+      color: var(--teal-dark);
+      padding: 16px;
+      border-radius: 5px;
+      font-size: 0.9rem;
+      margin-top: 12px;
+      text-align: center;
+    }
+  </style>
+
+  <!-- Deferred full stylesheet -->
+  <link rel="stylesheet" href="css/style.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="css/style.css"></noscript>
+  <link rel="stylesheet" href="css/animations.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="css/animations.css"></noscript>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav id="main-nav" role="navigation" aria-label="Main navigation">
+    <a href="#home" class="nav-logo" aria-label="Law Office of Daniel R. York — home">
+      <img src="assets/images/logo.webp" alt="Law Office of Daniel R. York logo" width="42" height="42">
+      <div class="nav-logo-text">
+        <span class="nav-logo-name">Daniel R. York</span>
+        <span class="nav-logo-sub">Elder Law Attorney</span>
+      </div>
+    </a>
+
+    <ul class="nav-links" role="list">
+      <li><a href="#practice-areas">Practice Areas</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#approach">Our Approach</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="tel:7147383400" class="nav-cta">(714) 738-3400</a></li>
+    </ul>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-controls="mobile-nav" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <nav id="mobile-nav" class="mobile-nav" aria-hidden="true" aria-label="Mobile navigation">
+    <a href="#practice-areas" tabindex="-1">Practice Areas</a>
+    <a href="#about" tabindex="-1">About Dan York</a>
+    <a href="#approach" tabindex="-1">Our Approach</a>
+    <a href="#contact" tabindex="-1">Contact</a>
+    <a href="tel:7147383400" class="mob-cta" tabindex="-1">(714) 738-3400</a>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <picture>
+          <source srcset="assets/images/hero.webp" type="image/webp">
+          <img src="assets/images/hero.jpg" alt="Law Office of Daniel R. York — Fullerton, CA" width="900" height="600" fetchpriority="high">
+        </picture>
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <div class="hero-badge">Elder Law Attorney &bull; Orange County</div>
+        <h1>Protecting Seniors &<br><em>Their Families</em><br>in Orange County</h1>
+        <p class="hero-sub">Estate planning, long-term care, probate and trust administration — tailored to your goals, with fixed fees quoted upfront in writing.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn-primary">Schedule a Consultation</a>
+          <a href="#practice-areas" class="btn-outline">View Practice Areas</a>
+        </div>
+      </div>
+      <div class="hero-trust" aria-label="Trust indicators">
+        <div class="hero-trust-item">
+          <strong>Since 1987</strong>
+          <span>Licensed in California</span>
+        </div>
+        <div class="hero-trust-item">
+          <strong>NAELA Member</strong>
+          <span>National Elder Law Org.</span>
+        </div>
+        <div class="hero-trust-item">
+          <strong>Fixed Fees</strong>
+          <span>Quoted upfront in writing</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRACTICE AREAS -->
+    <section class="services" id="practice-areas">
+      <div class="container">
+        <p class="section-label reveal">Practice Areas</p>
+        <h2 class="section-title reveal">Comprehensive Elder Law<br>Services</h2>
+        <p class="section-lead reveal">From planning for the future to navigating the challenges of today, Dan York provides counsel that reflects your values and protects what matters most.</p>
+
+        <div class="services-grid">
+
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            </div>
+            <h3>Estate Planning</h3>
+            <p>Comprehensive planning including wills, trusts, powers of attorney, and advance health care directives. Goes beyond a Last Will — counsels clients to reflect goals and wishes for every phase of life.</p>
+          </div>
+
+          <div class="service-card reveal reveal-delay-1">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+            </div>
+            <h3>Long-Term Care Planning</h3>
+            <p>Reviews private and public resources to meet long-term care needs. Ensures your estate plan supports and maximizes your long-term care options.</p>
+          </div>
+
+          <div class="service-card reveal reveal-delay-2">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            </div>
+            <h3>Incapacity Planning</h3>
+            <p>In the event of incapacitating disability, your chosen trustee and agent act to manage your finances and care according to your wishes.</p>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="3"></line></svg>
+            </div>
+            <h3>Estate Administration &amp; Probate</h3>
+            <p>Upon passing, handles duties for those left in charge. Manages deadlines, notices, record-keeping, and final distribution of assets — even when probate court is not required.</p>
+          </div>
+
+          <div class="service-card reveal reveal-delay-1">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            </div>
+            <h3>Trust Administration</h3>
+            <p>Administration of living trusts after the grantor's death or incapacity, ensuring proper management and distribution of trust assets.</p>
+          </div>
+
+          <div class="service-card reveal reveal-delay-2">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            </div>
+            <h3>Conservatorship</h3>
+            <p>Legal process for managing the affairs of individuals who are unable to do so themselves, protecting vulnerable adults in your family.</p>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+            </div>
+            <h3>Powers of Attorney</h3>
+            <p>Durable financial and health care powers of attorney, granting your chosen agent authority to act on your behalf when you cannot.</p>
+          </div>
+
+          <div class="service-card reveal reveal-delay-1">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+            </div>
+            <h3>Advance Health Care Directives</h3>
+            <p>Documents specifying your medical wishes when you cannot communicate, ensuring your health care decisions are honored.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about-inner">
+          <div class="about-image-wrap reveal">
+            <picture>
+              <source srcset="assets/images/attorney.webp" type="image/webp">
+              <img src="assets/images/attorney.jpg" alt="Daniel R. York, Elder Law Attorney" width="400" height="400" loading="lazy">
+            </picture>
+            <div class="about-accent" aria-hidden="true"></div>
+          </div>
+
+          <div class="about-text">
+            <p class="section-label reveal">About</p>
+            <h2 class="section-title reveal">Daniel R. York<br>Elder Law Attorney</h2>
+            <p class="section-lead reveal">Licensed since 1987, Dan York has spent decades helping Orange County seniors and their families plan for the future with clarity and confidence.</p>
+
+            <div class="about-credentials reveal">
+              <div class="credential-item">
+                <span class="credential-dot" aria-hidden="true"></span>
+                <span>J.D., Western State University College of Law</span>
+              </div>
+              <div class="credential-item">
+                <span class="credential-dot" aria-hidden="true"></span>
+                <span>B.A., University of California, Berkeley</span>
+              </div>
+              <div class="credential-item">
+                <span class="credential-dot" aria-hidden="true"></span>
+                <span>Admitted: California State Bar (Bar #132078)</span>
+              </div>
+              <div class="credential-item">
+                <span class="credential-dot" aria-hidden="true"></span>
+                <span>Admitted: U.S. Federal District Court, Central District of California</span>
+              </div>
+              <div class="credential-item">
+                <span class="credential-dot" aria-hidden="true"></span>
+                <span>Member, National Academy of Elder Law Attorneys (NAELA)</span>
+              </div>
+              <div class="credential-item">
+                <span class="credential-dot" aria-hidden="true"></span>
+                <span>Member, California State Bar — Trusts and Estates Section</span>
+              </div>
+              <div class="credential-item">
+                <span class="credential-dot" aria-hidden="true"></span>
+                <span>Member, Wealth Counsel, LLC</span>
+              </div>
+              <div class="credential-item">
+                <span class="credential-dot" aria-hidden="true"></span>
+                <span>Chair, North Orange County Senior Collaborative</span>
+              </div>
+              <div class="credential-item">
+                <span class="credential-dot" aria-hidden="true"></span>
+                <span>Instructor, "Senior Care 101" — a class for families and caregivers</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPROACH -->
+    <section class="approach" id="approach">
+      <div class="container">
+        <p class="section-label reveal" style="color: rgba(255,255,255,0.55);">How We Work</p>
+        <h2 class="section-title reveal">Our Approach to Elder Law</h2>
+        <p class="section-lead reveal">Dan York takes a counseling-based approach — helping clients reflect their goals and values in plans that protect every phase of life. All fees are fixed and quoted in writing upfront.</p>
+
+        <div class="approach-cards">
+          <div class="approach-card reveal">
+            <div class="icon-wrap" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#69c8c3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v4l3 3"></path></svg>
+            </div>
+            <h3>Your Goals First</h3>
+            <p>Every plan begins by understanding your values and wishes — not a one-size-fits-all template.</p>
+          </div>
+          <div class="approach-card reveal reveal-delay-1">
+            <div class="icon-wrap" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#69c8c3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+            </div>
+            <h3>Fixed Fees Upfront</h3>
+            <p>All fees are quoted in writing before any work begins. No surprises. No hourly billing uncertainty.</p>
+          </div>
+          <div class="approach-card reveal reveal-delay-2">
+            <div class="icon-wrap" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#69c8c3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            </div>
+            <h3>Community Focused</h3>
+            <p>Active in the North Orange County Senior Collaborative and a speaker for community groups on senior topics.</p>
+          </div>
+          <div class="approach-card reveal reveal-delay-3">
+            <div class="icon-wrap" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#69c8c3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            </div>
+            <h3>Comprehensive Protection</h3>
+            <p>Plans cover privacy, expense minimization, asset protection, incapacity, and final wishes — every phase of life.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact-inner">
+          <div class="contact-info">
+            <p class="section-label reveal">Contact</p>
+            <h2 class="section-title reveal">Get in Touch</h2>
+            <p class="section-lead reveal">Located in the Chapman Law Building in Fullerton. Call or email to schedule a consultation — Dan will personally discuss your situation and explain how he can help.</p>
+
+            <div class="contact-info-items">
+              <div class="contact-info-item reveal">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#459C97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.63 3.35 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.64a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.72 16l.2.92z"></path></svg>
+                </div>
+                <div>
+                  <strong>Phone</strong>
+                  <a href="tel:7147383400">(714) 738-3400</a>
+                </div>
+              </div>
+              <div class="contact-info-item reveal reveal-delay-1">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#459C97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <div>
+                  <strong>Email</strong>
+                  <a href="mailto:DanYorkLaw@aol.com">DanYorkLaw@aol.com</a>
+                </div>
+              </div>
+              <div class="contact-info-item reveal reveal-delay-2">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#459C97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div>
+                  <strong>Address</strong>
+                  <span>1953 E. Chapman Ave.<br>Chapman Law Building<br>Fullerton, CA 92831</span>
+                </div>
+              </div>
+              <div class="contact-info-item reveal reveal-delay-3">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#459C97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                </div>
+                <div>
+                  <strong>Office Hours</strong>
+                  <span>Monday – Friday, 9:00 AM – 5:00 PM</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap reveal">
+            <h3>Send a Message</h3>
+            <p>We'll get back to you within one business day.</p>
+            <form action="https://formspree.io/f/xyzformspree" method="POST" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="first_name">First Name *</label>
+                  <input type="text" id="first_name" name="first_name" required autocomplete="given-name">
+                </div>
+                <div class="form-group">
+                  <label for="last_name">Last Name *</label>
+                  <input type="text" id="last_name" name="last_name" required autocomplete="family-name">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required autocomplete="email">
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel">
+              </div>
+              <div class="form-group">
+                <label for="service">Area of Interest</label>
+                <select id="service" name="service">
+                  <option value="">Select a practice area...</option>
+                  <option value="Estate Planning">Estate Planning</option>
+                  <option value="Long-Term Care Planning">Long-Term Care Planning</option>
+                  <option value="Estate Administration & Probate">Estate Administration &amp; Probate</option>
+                  <option value="Trust Administration">Trust Administration</option>
+                  <option value="Conservatorship">Conservatorship</option>
+                  <option value="Incapacity Planning">Incapacity Planning</option>
+                  <option value="Powers of Attorney">Powers of Attorney</option>
+                  <option value="Advance Health Care Directive">Advance Health Care Directive</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" required placeholder="Tell us briefly about your situation..."></textarea>
+              </div>
+              <button type="submit" class="btn-submit">Send Message</button>
+              <div class="form-success" id="form-success" role="alert">
+                Thank you! Your message has been sent. We'll be in touch within one business day.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <h3>Law Office of Daniel R. York</h3>
+          <p>Elder law attorney serving Fullerton and Orange County since 1987. Estate planning, long-term care, probate, and trust administration with fixed fees quoted upfront.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Practice Areas</h4>
+          <ul>
+            <li><a href="#practice-areas">Estate Planning</a></li>
+            <li><a href="#practice-areas">Long-Term Care Planning</a></li>
+            <li><a href="#practice-areas">Estate Administration</a></li>
+            <li><a href="#practice-areas">Trust Administration</a></li>
+            <li><a href="#practice-areas">Conservatorship</a></li>
+            <li><a href="#practice-areas">Powers of Attorney</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:7147383400">(714) 738-3400</a></li>
+            <li><a href="mailto:DanYorkLaw@aol.com">DanYorkLaw@aol.com</a></li>
+            <li><a href="https://www.linkedin.com/in/dan-york-6224808/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Law Office of Daniel R. York. All rights reserved.</p>
+        <p>1953 E. Chapman Ave., Fullerton, CA 92831</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
